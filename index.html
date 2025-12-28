@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nossa História de Amor</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS Customizado -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <!-- Player de Música -->
+    <div class="music-player">
+        <button class="music-btn" id="musicToggle">▶</button>
+        <span class="music-text">Lembro de ti ao escutar...</span>
+    </div>
+
+    <audio id="backgroundMusic" loop>
+        <source src="BkPlanos.mp3" type="audio/mpeg">
+        Seu navegador não suporta áudio.
+    </audio>
+
+    <!-- Pétalas -->
+    <div class="petal" style="left: 5%; animation-delay: 0s;"></div>
+    <div class="petal" style="left: 15%; animation-delay: 2s;"></div>
+    <div class="petal" style="left: 25%; animation-delay: 4s;"></div>
+    <div class="petal" style="left: 35%; animation-delay: 6s;"></div>
+    <div class="petal" style="left: 45%; animation-delay: 8s;"></div>
+    <div class="petal" style="left: 55%; animation-delay: 10s;"></div>
+    <div class="petal" style="left: 65%; animation-delay: 12s;"></div>
+    <div class="petal" style="left: 75%; animation-delay: 14s;"></div>
+    <div class="petal" style="left: 85%; animation-delay: 16s;"></div>
+    <div class="petal" style="left: 95%; animation-delay: 18s;"></div>
+
+    <!-- Brilhos -->
+    <div class="sparkle" style="left: 10%; top: 20%; animation-delay: 0s;"></div>
+    <div class="sparkle" style="left: 30%; top: 40%; animation-delay: 1s;"></div>
+    <div class="sparkle" style="left: 50%; top: 60%; animation-delay: 2s;"></div>
+    <div class="sparkle" style="left: 70%; top: 30%; animation-delay: 1.5s;"></div>
+    <div class="sparkle" style="left: 90%; top: 70%; animation-delay: 0.5s;"></div>
+
+    <!-- Modal para Imagens -->
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-content" id="modalImage" alt="Imagem ampliada">
+    </div>
+
+    <!-- Seção 1: Nossa História -->
+    <section id="section1">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="section-content">
+                        <h1>Nossa História</h1>
+                        <div class="decorative-line"></div>
+                        <p class="opening-quote">"Algumas histórias começam sem aviso…<br>E mesmo assim mudam tudo."</p>
+                        <div class="video-container">
+                            <video controls autoplay muted loop playsinline>
+                                <source src="elaolhando.mp4" type="video/mp4">
+                                Seu navegador não suporta vídeos.
+                            </video>
+                        </div>
+
+                        <div class="row love-counter g-3">
+                            <div class="col-12 col-md-4">
+                                <div class="counter-box">
+                                    <div class="counter-number" id="days">0</div>
+                                    <div class="counter-label">dias juntos</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="counter-box">
+                                    <div class="counter-number" id="hours">0</div>
+                                    <div class="counter-label">horas</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="counter-box">
+                                    <div class="counter-number" id="minutes">0</div>
+                                    <div class="counter-label">minutos</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 2: Primeiro Encontro -->
+    <section id="section2">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="section-content">
+                        <h2>O Primeiro Encontro</h2>
+                        <div class="decorative-line"></div>
+                        <p>Era um dia comum, como tantos outros que passam sem deixar marcas.</p>
+                        <p>Mas então aconteceu algo inesperado, algo que mudaria tudo.</p>
+                        <p>Então você aparece para buscar sua irmã.</p>
+
+                        <div class="image-container" data-src="eladecarro.jpg">
+                            <img src="eladecarro.jpg" alt="Primeiro Encontro" class="img-fluid">
+                        </div>
+
+                        <p>Um olhar que chamou atenção, que fez o tempo parar por um instante.</p>
+                        <p>Um sorriso que ficou na memória, gravado como uma fotografia perfeita.</p>
+
+                        <div class="image-container" data-src="elasorrindo2.jpg">
+                            <img src="elasorrindo2.jpg" alt="O Olhar" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 3: Linha do Tempo -->
+    <section id="timeline-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-xl-10">
+                    <div class="section-content">
+                        <h2>Nossa Linha do Tempo</h2>
+                        <div class="decorative-line"></div>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <h3>Primeiro Olhar</h3>
+                                    <p>Quando nossos olhos se encontraram pela primeira vez e algo dentro de mim soube
+                                        que você seria especial.</p>
+                                </div>
+                                <div class="timeline-date">Dia 1</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <h3>Primeiro Abraço</h3>
+                                    <p>Aquele abraço que disse mais que mil palavras, que fez meu coração disparar.</p>
+                                </div>
+                                <div class="timeline-date">Semana 1</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <h3>Primeira Conversa</h3>
+                                    <p>Horas e horas falando sobre tudo e nada, descobrindo que tínhamos muito em comum.
+                                    </p>
+                                </div>
+                                <div class="timeline-date">Mês 1</div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-content">
+                                    <h3>Eu Te Amo</h3>
+                                    <p>As três palavras que mudaram tudo e selaram nosso destino juntos.</p>
+                                </div>
+                                <div class="timeline-date">Hoje</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 4: Conversas -->
+    <section id="section3">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="section-content">
+                        <h2>As Conversas Que Nunca Acabavam</h2>
+                        <div class="decorative-line"></div>
+                        <p>Depois de uma reclamação, começaram as conversas. Aquelas que se estenderam pelas madrugadas,
+                            onde o tempo perde o sentido.</p>
+                        <p>Risadas bobas que só nós dois entendemos, piadas internas que viram parte da rotina.</p>
+
+                        <div class="video-container">
+                            <video controls autoplay muted loop playsinline>
+                                <source src="dancaquandocome.mp4" type="video/mp4">
+                                Seu navegador não suporta vídeos.
+                            </video>
+                        </div>
+
+                        <p>E aqueles silêncios confortáveis, onde não é preciso dizer nada para estar perto, agora
+                            descobrir que sim, é preciso.</p>
+                        <p>O carinho crescendo aos poucos, natural como respirar, inevitável como o amanhecer.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 5: Cartas do Coração -->
+    <section id="letters-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="section-content">
+                        <h2>Cartas do Coração</h2>
+                        <div class="decorative-line"></div>
+                        <p class="mb-5">Clique em cada carta para ler uma mensagem especial...</p>
+
+                        <div class="row love-letters g-4">
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="letter">
+                                    <div class="letter-title">Sobre seu sorriso</div>
+                                    <div class="letter-preview">Clique para ler...</div>
+                                    <div class="letter-full">
+                                        <p>O seu sorriso é a coisa mais linda que eu já vi. Ele ilumina até os meus dias
+                                            mais escuros e faz qualquer problema parecer pequeno. Cada vez que você
+                                            sorri, meu coração encontra mais um motivo pra se apaixonar por você.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="letter">
+                                    <div class="letter-title">Sobre sua risada</div>
+                                    <div class="letter-preview">Clique para ler...</div>
+                                    <div class="letter-full">
+                                        <p>A sua risada é a minha música favorita. É genuína, contagiante e tem o poder
+                                            de iluminar qualquer momento. Não existe som no mundo que me faça querer
+                                            tanto te ver feliz quanto o som do seu riso.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="letter">
+                                    <div class="letter-title">Sobre seu jeito</div>
+                                    <div class="letter-preview">Clique para ler...</div>
+                                    <div class="letter-full">
+                                        <p>Seu jeito único de ser, seus gestos, suas manias… tudo em você me encanta.
+                                            Sua autenticidade é rara, e é exatamente isso que te torna tão especial.
+                                            Nunca deixe de ser quem você é, porque é assim que você ilumina tudo ao seu
+                                            redor.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="letter">
+                                    <div class="letter-title">Sobre admiração</div>
+                                    <div class="letter-preview">Clique para ler...</div>
+                                    <div class="letter-full">
+                                        <p>Eu admiro a sua força, mesmo quando você acha que está fraca, você é muito
+                                            mais incrível do que imagina, tem algo em você que me inspira a ser melhor
+                                            todos os dias.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="letter">
+                                    <div class="letter-title">Sobre nós</div>
+                                    <div class="letter-preview">Clique para ler...</div>
+                                    <div class="letter-full">
+                                        <p>Nós somos perfeitos juntos. Não porque tudo seja fácil, mas porque escolhemos
+                                            enfrentar cada desafio lado a lado. Em meio aos dias bons e aos difíceis,
+                                            aprendemos a crescer, a ouvir, a cuidar um do outro. Obrigado por escolher
+                                            caminhar comigo, por acreditar na nossa história e por transformar cada
+                                            momento simples em algo especial. Com você, até os caminhos mais incertos
+                                            fazem sentido.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4">
+                                <div class="letter">
+                                    <div class="letter-title">Sobre o amor</div>
+                                    <div class="letter-preview">Clique para ler...</div>
+                                    <div class="letter-full">
+                                        <p>Te amar é fácil, natural e verdadeiro, não te escolho só nos dias bons, eu te
+                                            escolho todos os dias, com você, eu não quero só momentos… eu quero uma
+                                            história. Em meio aos dias bons e aos difíceis, aprendemos a crescer, a
+                                            ouvir, a cuidar um do outro. Obrigado por escolher caminhar comigo, por
+                                            acreditar na nossa história e por transformar cada momento simples em algo
+                                            especial. Com você, até os caminhos mais incertos fazem sentido.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 6: Quando o Coração Percebe -->
+    <section id="section4">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="section-content">
+                        <h2>Quando o Coração Percebe</h2>
+                        <div class="decorative-line"></div>
+                        <p>Houve um momento, talvez você se lembre, do primeiro abraço tímido.</p>
+                        <p>Daquele nervosismo bom, da emoção de estar perto, do coração acelerado.</p>
+                        <p>Foi quando tudo ficou diferente. Quando o "gostar" virou algo muito maior.</p>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Seção 7: Nossos Momentos (Polaroids) -->
+    <section id="polaroid-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="section-content">
+                        <h2>Nossos Momentos</h2>
+                        <div class="decorative-line"></div>
+                        <p class="mb-5">Cada foto é uma lembrança guardada no coração...</p>
+
+                        <div class="polaroid-grid">
+                            <div class="polaroid">
+                                <img src="praia1.jpg" alt="Momento 1">
+                                <div class="polaroid-caption">Nossa virada ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="sorvete1.jpg" alt="Momento 2">
+                                <div class="polaroid-caption">Nosso açai ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="cinema1.jpg" alt="Momento 3">
+                                <div class="polaroid-caption">Aquele cineminha ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="volei1.jpg" alt="Momento 4">
+                                <div class="polaroid-caption">Dupla perfeita ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="eladecarro.jpg" alt="Momento 5">
+                                <div class="polaroid-caption">Minha piloto ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="sanjudecria.jpg" alt="Momento 6">
+                                <div class="polaroid-caption">São pedro ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="academia2.jpg" alt="Momento 7">
+                                <div class="polaroid-caption">Dias na academia ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="praia2.jpg" alt="Momento 8">
+                                <div class="polaroid-caption">Beijo da virada ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="motoencapetada.jpg" alt="Momento 8">
+                                <div class="polaroid-caption">Seu piloto ♡</div>
+                            </div>
+                            <div class="polaroid">
+                                <img src="academia1.webp" alt="Momento 8">
+                                <div class="polaroid-caption">Seu lazer ♡</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 8: Ela -->
+    <section id="section5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="section-content">
+                        <h2>Ela</h2>
+                        <div class="decorative-line"></div>
+                        <p>Linda de uma forma que tira o fôlego, doce como mel em dias frios.</p>
+                        <p>Engraçada do jeito que faz qualquer momento ruim ficar leve.</p>
+                        <p>Sensível e chorona, sim, mas é isso que a torna tão humana, tão real.</p>
+
+                        <div class="image-container" data-src="nossahistoria.png">
+                            <img src="nossahistoria.png" alt="Ela" class="img-fluid">
+                        </div>
+
+                        <p>Carinhosa de um jeito que aquece a alma, que faz sentir em casa.</p>
+                        <p>E perfeita. Não pela ausência de defeitos, mas perfeita do jeitinho que é.</p>
+                        <p>Perfeita para mim.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção 9: Para Você -->
+    <section id="section6">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <div class="section-content final-section">
+                        <h2>Para Você</h2>
+                        <div class="decorative-line"></div>
+                        <p>Esse espaço é só uma pequena tentativa de mostrar o quanto você é importante pra mim.</p>
+                        <p>Cada foto, cada palavra e cada detalhe foram pensados com amor.</p>
+
+                        <div class="video-container">
+                            <video controls autoplay muted loop playsinline>
+                                <source src="sanjucadecria2.mp4" type="video/mp4">
+                                Seu navegador não suporta vídeos.
+                            </video>
+                        </div>
+
+                        <p>Obrigado por existir, por me escolher e por fazer meus dias mais felizes.</p>
+                        <p style="font-size: 1.8rem; color: #b88862; font-weight: 400; margin-top: 40px;">Feliz
+                            aniversário.</p>
+                        <div class="signature">Com todo meu amor</div>
+                        <div class="signature">♡ Te Amo Ellen ♡</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="imageModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <img id="modalImage">
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- JavaScript Customizado -->
+    <script src="index.js"></script>
+</body>
+
+</html>
